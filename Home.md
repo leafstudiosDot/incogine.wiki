@@ -1,1 +1,1 @@
-Welcome to the incogine wiki!
+Welcome to Incogine Wiki
